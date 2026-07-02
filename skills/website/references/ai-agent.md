@@ -130,7 +130,7 @@ agentRoutes.post("/messages", async (c) => {
   const { messages } = await c.req.json();
   return createAgentUIStreamResponse({
     agent,
-    messages,
+    uiMessages: messages,
   });
 });
 ```
